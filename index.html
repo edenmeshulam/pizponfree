@@ -201,7 +201,7 @@
   .series-bg { background: linear-gradient(#E9F7FF, #F7F3FF); }
   .series-top { display: grid; gap: 28px; align-items: center; }
   @media (min-width: 900px) { .series-top { grid-template-columns: 1.1fr .9fr; } }
-  .series-top img { width: 100%; max-width: 420px; height: auto; justify-self: center; }
+  .series-top img { width: 100%; max-width: 440px; height: auto; justify-self: center; }
   .series-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
   .series-btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; font-weight: 700; text-decoration: none; }
   .series-btn.yt { background: #E62117; color: #fff; }
@@ -211,7 +211,8 @@
   .series-video { aspect-ratio: 9 / 16; width: 100%; max-width: 360px; margin-inline: auto; border: 0; border-radius: 24px; box-shadow: 0 16px 40px rgba(76,45,166,.2); background: #000; }
   .series-cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
   .series-cast figure { margin: 0; background: #fff; border-radius: 22px; padding: 12px; }
-  .series-cast img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: top; border-radius: 16px; display: block; }
+  .series-cast img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 35%; border-radius: 16px; display: block; }
+  @media (min-width: 900px) { .series-cast { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   .series-cast b { display: block; font-size: 18px; margin-top: 8px; }
   .series-cast span { color: #6B5F8C; font-size: 15px; line-height: 1.45; }
   .series-shorts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
@@ -506,7 +507,7 @@
           <a class="series-btn soft" href="https://www.youtube.com/@pizponkids">לערוץ ביוטיוב</a>
         </div>
       </div>
-      <img src="img/series_logo.png" alt="הבית של פצפון" loading="lazy">
+      <img src="img/series_logo.webp" alt="הבית של פצפון" loading="lazy">
     </div>
     <div class="series-media">
       <iframe class="series-video" src="https://www.youtube-nocookie.com/embed/3zpR6pzNPNY?rel=0" title="הבית של פצפון – פרק 1: בוקר טוב, פצפון!" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
