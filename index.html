@@ -198,6 +198,24 @@
     border-radius: 999px; padding: 8px 18px; font: 800 15px 'Rubik', system-ui, sans-serif; cursor: pointer;
   }
   .motion-btn:focus-visible { outline-color: #FFE27A; }
+  .series-bg { background: linear-gradient(#E9F7FF, #F7F3FF); }
+  .series-top { display: grid; gap: 28px; align-items: center; }
+  @media (min-width: 900px) { .series-top { grid-template-columns: 1.1fr .9fr; } }
+  .series-top img { width: 100%; max-width: 420px; height: auto; justify-self: center; }
+  .series-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .series-btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 26px; font-weight: 700; text-decoration: none; }
+  .series-btn.yt { background: #E62117; color: #fff; }
+  .series-btn.soft { background: #fff; color: #2C2050; border: 2px solid #D9CFF5; }
+  .series-media { display: grid; gap: 24px; margin-top: 36px; }
+  @media (min-width: 900px) { .series-media { grid-template-columns: 360px 1fr; align-items: start; } }
+  .series-video { aspect-ratio: 9 / 16; width: 100%; max-width: 360px; margin-inline: auto; border: 0; border-radius: 24px; box-shadow: 0 16px 40px rgba(76,45,166,.2); background: #000; }
+  .series-cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+  .series-cast figure { margin: 0; background: #fff; border-radius: 22px; padding: 12px; }
+  .series-cast img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: top; border-radius: 16px; display: block; }
+  .series-cast b { display: block; font-size: 18px; margin-top: 8px; }
+  .series-cast span { color: #6B5F8C; font-size: 15px; line-height: 1.45; }
+  .series-shorts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .series-shorts a { background: #fff; border-radius: 14px; padding: 8px 14px; font-weight: 700; color: #4A2FA6; text-decoration: none; }
   .cards-bg { background: radial-gradient(120% 90% at 50% 0%, #6D3BEF, #3B1A99 60%, #1E0B5C); color: #fff; }
   .cards-bg h2 { color: #fff; }
   .cards-bg .abc-list { color: var(--ink-soft, #6B5F8C); }
@@ -470,6 +488,38 @@
           <img class="art" src="img/hero_unicorn.webp" alt="">
           <div class="corner"><b class="rating">93</b><span class="team">MAGIC</span><i class="dot" style="background:#A855F7"></i></div>
           <div class="nb"><b class="nm">UNICORN</b><span class="he" dir="rtl">חד-קרן</span><hr><div class="stats"><span>94<small>MAGIC</small></span><span>82<small>SPEED</small></span><span>96<small>SPARKLE</small></span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="series-bg" id="series">
+  <div class="wrap">
+    <div class="series-top">
+      <div>
+        <div class="eyebrow">חדש: סדרה ביוטיוב</div>
+        <h2>הבית של פצפון</h2>
+        <p class="sub" style="margin-inline:0">סדרת תלת־ממד בעברית לגילאי 3–7. בכל פרק פצפון וחבריו עוברים יום קטן, סבתא ינשופה מלמדת 5 מילים באנגלית, וגיבור־על יוצא מהקלף. באפליקציה מחכה מכתב מסבתא עם אותן מילים וקלף הגיבור של הפרק.</p>
+        <div class="series-btns">
+          <a class="series-btn yt" href="https://youtu.be/3zpR6pzNPNY">▶ לצפייה בפרק 1</a>
+          <a class="series-btn soft" href="https://www.youtube.com/@pizponkids">לערוץ ביוטיוב</a>
+        </div>
+      </div>
+      <img src="img/series_logo.png" alt="הבית של פצפון" loading="lazy">
+    </div>
+    <div class="series-media">
+      <iframe class="series-video" src="https://www.youtube-nocookie.com/embed/3zpR6pzNPNY?rel=0" title="הבית של פצפון – פרק 1: בוקר טוב, פצפון!" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      <div>
+        <div class="series-cast">
+          <figure><img src="img/series_pizpon.jpg" alt="" loading="lazy"><b>פצפון</b><span>ינשוף קטן וסקרן שגר בבית העץ. כל בוקר מתחיל אצלו בשיר.</span></figure>
+          <figure><img src="img/series_pitzi.jpg" alt="" loading="lazy"><b>פיצי</b><span>החברה הכי טובה של פצפון. חוזרת על כל מילה ואוהבת לנחש.</span></figure>
+          <figure><img src="img/series_granny.jpg" alt="" loading="lazy"><b>סבתא ינשופה</b><span>מנהלת את "הפינה של סבתא" ומלמדת 5 מילים באנגלית בכל פרק.</span></figure>
+          <figure><img src="img/series_cards.jpg" alt="" loading="lazy"><b>גיבורי הקלפים</b><span>בכל פרק יוצא גיבור אחר מהקלף – ואותם קלפים אוספים באפליקציה.</span></figure>
+        </div>
+        <div class="series-shorts">
+          <a href="https://youtube.com/shorts/B2gIFTNPLj4">🎵 השיר של פצפון</a>
+          <a href="https://www.youtube.com/@pizponkids/shorts">כל הקטעים הקצרים</a>
         </div>
       </div>
     </div>
